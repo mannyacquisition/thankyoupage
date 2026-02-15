@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>You're All Set! Check Your Email | Let's Go CFO</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .check-animation {
+            animation: checkPop 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        @keyframes checkPop {
+            0% {
+                transform: scale(0);
+                opacity: 0;
+            }
+            50% {
+                transform: scale(1.1);
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { 
+                opacity: 0; 
+                transform: translateY(20px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-slate-100 min-h-screen flex items-center justify-center px-4">
+    
+    <div class="max-w-3xl w-full">
+        <!-- Success Icon -->
+        <div class="text-center mb-8">
+            <div class="check-animation inline-flex items-center justify-center w-24 h-24 bg-green-500 rounded-full mb-6">
+                <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/>
+                </svg>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-black text-slate-900 mb-4">
+                You're All Set! 🎉
+            </h1>
+            <p class="text-xl text-slate-600 mb-2">
+                Your margin audit is confirmed.
+            </p>
+            <p class="text-lg text-slate-500">
+                Check your email for calendar invite + prep details
+            </p>
+        </div>
+
+        <!-- Main Content Card -->
+        <div class="bg-white rounded-2xl shadow-2xl p-8 md:p-12 mb-8 fade-in">
+            <!-- Video Section -->
+            <div class="mb-8">
+                <h2 class="text-2xl font-bold text-slate-900 mb-4 text-center">
+                    📺 Watch This 1-Minute Video
+                </h2>
+                <p class="text-slate-600 text-center mb-6">
+                    Quick overview of what to expect on your audit call
+                </p>
+                
+                <!-- Video Placeholder -->
+                <div class="relative rounded-xl overflow-hidden shadow-lg" style="padding-bottom: 56.25%; height: 0;">
+                    <div class="absolute inset-0 bg-gradient-to-br from-indigo-900 to-purple-900 flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <svg class="w-20 h-20 mx-auto mb-4 opacity-80" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"/>
+                            </svg>
+                            <p class="text-xl font-semibold">Your 1-Minute Prep Video</p>
+                            <p class="text-sm mt-2 opacity-80">Replace with your embedded video</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Next Steps -->
+            <div class="border-t border-slate-200 pt-8">
+                <h3 class="text-xl font-bold text-slate-900 mb-6 text-center">What Happens Next:</h3>
+                
+                <div class="space-y-4">
+                    <div class="flex items-start">
+                        <div class="bg-indigo-100 text-indigo-700 rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg mr-4 flex-shrink-0">1</div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 mb-1">Check Your Email (Next 2 Minutes)</h4>
+                            <p class="text-slate-600">You'll receive a calendar invite with Zoom link + quick prep checklist</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="bg-indigo-100 text-indigo-700 rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg mr-4 flex-shrink-0">2</div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 mb-1">Optional: Jot Down Your Tool Stack</h4>
+                            <p class="text-slate-600">List your PSA, RMM, and other SaaS tools (we'll review verbally on call—no spreadsheets needed)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="bg-indigo-100 text-indigo-700 rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg mr-4 flex-shrink-0">3</div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 mb-1">Show Up Ready to Find Your Leak</h4>
+                            <p class="text-slate-600">15 minutes with a CPA who actually understands MSP margins. We'll show you exactly where your 25 points are going.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Additional Value -->
+        <div class="bg-gradient-to-br from-indigo-600 to-purple-600 text-white rounded-xl p-6 text-center shadow-xl fade-in">
+            <p class="text-lg mb-2">
+                <strong>Pro Tip:</strong> Add <strong>david@letsgocfo.com</strong> to your contacts
+            </p>
+            <p class="text-sm opacity-90">
+                So our emails don't end up in spam before your call
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <div class="text-center mt-8 text-slate-500 text-sm">
+            <p>Questions before your call?</p>
+            <p class="mt-1">Email: <a href="mailto:david@letsgocfo.com" class="text-indigo-600 hover:underline font-medium">david@letsgocfo.com</a> | Phone: <a href="tel:9254574399" class="text-indigo-600 hover:underline font-medium">(925) 457-4399</a></p>
+        </div>
+    </div>
+
+</body>
+</html>
